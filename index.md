@@ -1,33 +1,33 @@
-# LLM Wiki — Index
+# Research Wiki — Index
 
 A catalog of all papers and wiki pages in this knowledge base.
 
 ---
 
-## language-models
+## game-theory
 
-<!-- Add entries like: [[language-models/vaswani-2017-attention-is-all-you]] — Transformer architecture -->
+- [[game-theory/kim-2023-aggregators-contract-design-problem]] — Principal-agent contract design for demand response aggregator under two-dimensional asymmetric information
 
-## training
+## optimization
 
-<!-- Add entries like: [[training/ouyang-2022-training-language-models-follow]] — InstructGPT / RLHF -->
+<!-- Add entries like: [[optimization/author-year-title]] — description -->
 
-## alignment
+## data-science
 
-<!-- Add entries like: [[alignment/bai-2022-constitutional-ai-harmlessness]] — Constitutional AI -->
+<!-- Add entries like: [[data-science/author-year-title]] — description -->
 
-## inference
+## energy-systems
 
-<!-- Add entries like: [[inference/leviathan-2023-fast-inference-from]] — Speculative decoding -->
+<!-- Add entries like: [[energy-systems/author-year-title]] — description -->
 
-## multimodal
+## operations-research
 
-<!-- Add entries like: [[multimodal/radford-2021-learning-transferable-visual]] — CLIP -->
+<!-- Add entries like: [[operations-research/author-year-title]] — description -->
 
 ## concepts
 
-<!-- Add entries like: [[concepts/flash-attention]] — Memory-efficient attention -->
+<!-- Add entries like: [[concepts/principal-agent-model]] — foundational framework -->
 
 ## overviews
 
-<!-- Add entries like: [[overviews/scaling-laws-overview]] — Synthesis of scaling law papers -->
+<!-- Add entries like: [[overviews/contract-theory-overview]] — synthesis across contract design papers -->

@@ -1,6 +1,6 @@
-# LLM Wiki — Large Language Models & AI Research
+# Research Wiki — Game Theory, Optimization & Data Science
 
-A personal knowledge base of LLM and AI research papers, following [Karpathy's LLM Wiki pattern](https://gist.github.com/karpathy/1dd0294ef9567971c1e4348a90d69285):
+A personal knowledge base of research papers, following [Karpathy's LLM Wiki pattern](https://gist.github.com/karpathy/1dd0294ef9567971c1e4348a90d69285):
 
 ```
 Original PDF → sources/*.md (LLM summary) → wiki/{category}/*.md (final page)
@@ -34,13 +34,13 @@ LLM_WIKI/
 ├── sources/                # PDF summaries (English)
 │   └── {author}-{year}-{title-5-words}.md
 └── wiki/                   # Wiki pages (English)
-    ├── language-models/    # Architecture papers (Transformers, GPT, etc.)
-    ├── training/           # Pre-training, fine-tuning, RLHF
-    ├── alignment/          # Safety, RLHF, Constitutional AI
-    ├── inference/          # Decoding, efficiency, quantization
-    ├── multimodal/         # Vision-language, audio, video models
-    ├── concepts/           # Key methods, algorithms explained generically
-    └── overviews/          # Synthesis pages (where compounding happens)
+    ├── game-theory/        # Principal-agent, mechanism design, Stackelberg, auctions, contract theory
+    ├── optimization/       # Mathematical programming, stochastic/convex/integer optimization
+    ├── data-science/       # Machine learning, statistical learning, forecasting, data analysis
+    ├── energy-systems/     # Electricity markets, demand response, power systems, energy policy
+    ├── operations-research/ # Supply chain, logistics, queueing, scheduling
+    ├── concepts/           # Key methods and algorithms explained generically
+    └── overviews/          # Synthesis pages spanning multiple papers
 ```
 
 ## File Naming Convention
@@ -53,23 +53,23 @@ All three tiers (PDF, source, wiki) share the same stem:
 
 - Lowercase, special chars stripped, spaces → `-`
 - Year is 4 digits
-- Multi-institution papers: use first author's lastname
+- Multi-author papers: use first author's lastname
 
-Example: `vaswani-2017-attention-is-all-you.pdf`
+Example: `kim-2023-aggregators-contract-design-problem.pdf`
 
 ## Categories
 
 | Category | Includes |
 |---|---|
-| `language-models` | Transformer architectures, GPT, BERT, LLaMA, scaling laws |
-| `training` | Pre-training methods, fine-tuning, instruction tuning, RLHF |
-| `alignment` | Safety, Constitutional AI, red-teaming, value alignment |
-| `inference` | Decoding strategies, KV cache, quantization, speculative decoding |
-| `multimodal` | Vision-language models, image/audio/video understanding |
-| `concepts` | Key methods, algorithms explained generically |
+| `game-theory` | Principal-agent models, mechanism design, Stackelberg games, auctions, contract theory, information asymmetry |
+| `optimization` | Mathematical programming, convex/stochastic/integer optimization, decomposition methods |
+| `data-science` | Machine learning, statistical learning, forecasting, regression, clustering |
+| `energy-systems` | Electricity markets, demand response, power systems, energy policy, smart grid |
+| `operations-research` | Supply chain, logistics, queueing, scheduling, inventory management |
+| `concepts` | Key methods and algorithms explained generically |
 | `overviews` | Synthesis pages spanning multiple papers |
 
-Tip: classify by **method**, not topic. A paper on efficient attention goes to `inference`, not `language-models`.
+Tip: classify by **method**, not topic. A demand response paper using principal-agent models goes to `game-theory`, not `energy-systems`.
 
 ---
 
@@ -103,7 +103,7 @@ authors: Author List
 year: YYYY
 doi: DOI
 category: [category]
-pdf_path: /full/path/to/papers/{stem}.pdf
+pdf_path: /home/user/LLM_WIKI/papers/{stem}.pdf
 pdf_filename: {stem}.pdf
 source_collection: external
 ---
@@ -128,7 +128,7 @@ year: YYYY
 doi: DOI
 source: {stem}.md
 category: [category]
-pdf_path: /full/path/to/papers/{stem}.pdf
+pdf_path: /home/user/LLM_WIKI/papers/{stem}.pdf
 pdf_filename: {stem}.pdf
 source_collection: external
 tags: []
@@ -136,7 +136,7 @@ tags: []
 
 ## Summary
 ## Key Contributions
-## Methodology and Architecture
+## Methodology
 ## Results
 ## Related Papers
 - [[category/page]] — relationship
